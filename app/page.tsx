@@ -1,9 +1,17 @@
-import Image from "next/image";
 
+import Header, { Footer } from '../components/header';
+import Hero from '@/components/sections/Hero';
 export default function Home() {
   return (
-<div>
-  <h1>Home</h1>
-</div>
+    <>
+      <Header />
+
+      <main>
+      <Hero />
+
+      </main>
+
+      <Footer />
+    </>
   );
 }
