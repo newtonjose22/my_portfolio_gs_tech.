@@ -5,7 +5,7 @@ import Image from 'next/image';
 export default function Hero(){
 
     return (
-        <section className='flex flex-row justify-between items-center py-4 px-8'>
+        <section className='flex flex-row justify-between items-center py-28 px-8'>
             <div className='flex flex-col gap-4'>
                 <h1 className='text-6xl'><span className="text-[#39FF14]">Newton</span> José<span className='text-[#39FF14]'>.</span></h1>
                 <h2 className='text-2xl text-[#39FF14]'>Desenvolvedor FullStack</h2>
@@ -13,7 +13,7 @@ export default function Hero(){
             </div>
             <div>
                 <Image  
-                src="/img/HERO/hero.JPG" 
+                src="/img/HERO/HERO.png" 
                 alt="Hero-image" width={250} height={200}
                 />
             </div>

@@ -2,27 +2,35 @@ import Image from "next/image";
 
 export default function About(){
     return (
-        <section className="flex flex-col ">
-        <header className="flex flex-row items-center py-4 text-4xl">
-            Sobre Me
+        <section className="flex flex-col py-28 px-8">
+        <header className="flex flex-row items-center justify-center py-4 text-4xl">
+            <h1 className="text-4xl">Sobre Me</h1>
             </header>            
-        <div>
+        <div className="flex flex-row justify-between px-8 mt-8">
                  <Image 
-                              src="/img/HERO/hero.JPG" 
-                              alt="Hero-image" width={250} height={200}
+                              src="/img/ABOUT/About.png" 
+                              alt="Hero-image" width={250} height={150}
                               />
 
 
-                <div className="w-[300px] gap-4 px-4 py-4" >
+                <div className="flex flex-col gap-4 w-[400px]  " >
            
            <h1 className='text-2xl'>
             Eu sou <span className="text-[#39FF14]">Newton</span> José <span className='text-[#39FF14]'>.</span>
             </h1>
            
-           <p>Desenvolvedor FullStack, com foco no Desenvolvimento Web, Desktop, Mobile e Freelancer</p>
-           <p>Programador desde 2024, comecei  com cursos de programação e eletronica, tendo como as minhas primeiras  linguagens: Python e C.</p>
-            <p>Sempre me dediquei em criar soluções simples e eficazes com base na excelência e dedicação</p>                
-          <p>Entusiasta em Inteligência Artificial (IA), desde 2023.</p>
+           
+            <p>
+              Desenvolvedor Full Stack, com foco no desenvolvimento de aplicações
+              Web, Desktop e Mobile, atuando também como freelancer.
+            </p>
+
+    
+            <p>
+              Sou também entusiasta da Inteligência Artificial (IA), área
+              pela qual me interesso desde 2023.
+            </p>
+
     
                 
             </div>
