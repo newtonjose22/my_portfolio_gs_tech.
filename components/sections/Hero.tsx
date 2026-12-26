@@ -12,7 +12,7 @@ export default function Hero(){
                 <p className='w-[400px]'>Criando soluções firmes e duradoras com foco na eficiência e execelencia. Paixão e precisão.</p>
             </div>
             <div>
-                <Image className="rounded-full " 
+                <Image  
                 src="/img/HERO/hero.JPG" 
                 alt="Hero-image" width={250} height={200}
                 />
